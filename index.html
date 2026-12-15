@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Colour contrast matrix | Toolmoz</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<main>
+  <header><a href="https://toolmoz.com/">Toolmoz</a><a href="https://github.com/Toolmoz/contrast-matrix">View source ↗</a></header>
+  <h1>Colour contrast matrix</h1>
+  <p>Check every pair in your palette. Choose a text size and target, then export all the ratios as CSV.</p>
+  <section class="box">
+    <label for="palette">Hex colours · up to 16</label>
+    <textarea id="palette" rows="2" spellcheck="false">#162448 #365BD5 #F0BC60 #F5F7FD #FFFFFF</textarea>
+    <div class="row">
+      <label for="level">Target</label>
+      <select id="level">
+        <option value="4.5">AA normal text · 4.5</option>
+        <option value="3">AA large text · 3</option>
+        <option value="7">AAA normal text · 7</option>
+        <option value="4.5">AAA large text · 4.5</option>
+      </select>
+      <button id="export" class="primary">Export CSV</button>
+    </div>
+    <p role="status" id="notice"></p>
+    <div class="scroller" tabindex="0" role="region" aria-label="Contrast results"><table id="grid" aria-label="Contrast ratios between colours"></table></div>
+  </section>
+  <p>Each pair has the same ratio in either direction. Decisions use the full value before rounding. For solid colours only. <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">How WCAG defines large text</a></p>
+  <footer>Runs locally in your browser. No account or upload required. <a href="https://toolmoz.com/developers/">Developer guide</a></footer>
+</main>
+</body>
+</html>

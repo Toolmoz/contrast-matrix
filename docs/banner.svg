@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 282" width="1080" height="282" role="img" aria-label="Toolmoz · Contrast Matrix">
+  <defs><linearGradient id="panel" x2="1" y2=".25"><stop stop-color="#101C3E"/><stop offset="1" stop-color="#233D86"/></linearGradient></defs>
+  <rect width="1080" height="282" rx="24" fill="url(#panel)"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="48" y="42" width="46" height="46" rx="12" fill="#FFFFFF"/>
+    <g transform="translate(51 45) scale(.83)" fill="none"><path d="m5 15 18-7 20 7-19 8Z" fill="#4265DF" opacity=".35"/><path d="m5 15 19 8v21L5 36Z" fill="#4265DF"/><path d="m24 23 19-8v21l-19 8Z" fill="#4265DF" opacity=".7"/><path d="m5 15-4 9 16 7 7-8m19-8 4 9-16 7-7-8" fill="#4265DF"/><rect x="15" y="7" width="8" height="8" rx="2" fill="#f0bc60"/><rect x="26" y="4" width="8" height="8" rx="2" fill="#4265DF"/><rect x="25" y="15" width="7" height="7" rx="2" fill="white"/></g>
+    <text x="108" y="75" font-size="30" font-weight="700" fill="#FFFFFF">Toolmoz</text>
+    <text x="48" y="165" font-size="55" font-weight="700" fill="#FFFFFF">Contrast Matrix</text>
+    <g letter-spacing="2"><text x="50" y="229" font-size="17" font-weight="700" fill="#8BCBFF">ACCESSIBILITY</text></g>
+    <g transform="translate(752 60)"><rect x="4" y="14" width="62" height="62" rx="11" fill="#8BCBFF"/><text x="14" y="55" font-size="28" font-weight="700" fill="#162448">Aa</text><rect x="74" y="14" width="62" height="62" rx="11" fill="#3B57B0"/><text x="84" y="55" font-size="28" font-weight="700" fill="white">Aa</text><rect x="144" y="14" width="62" height="62" rx="11" fill="#F1EDFF"/><text x="154" y="55" font-size="28" font-weight="700" fill="#162448">Aa</text><rect x="214" y="14" width="62" height="62" rx="11" fill="#7CE0C4"/><text x="224" y="55" font-size="28" font-weight="700" fill="#162448">Aa</text><rect x="4" y="84" width="62" height="62" rx="11" fill="#6551C6"/><text x="14" y="125" font-size="28" font-weight="700" fill="white">Aa</text><rect x="74" y="84" width="62" height="62" rx="11" fill="#FFCA80"/><text x="84" y="125" font-size="28" font-weight="700" fill="#162448">Aa</text><rect x="144" y="84" width="62" height="62" rx="11" fill="#C6D9FF"/><text x="154" y="125" font-size="28" font-weight="700" fill="#162448">Aa</text><rect x="214" y="84" width="62" height="62" rx="11" fill="#204598"/><text x="224" y="125" font-size="28" font-weight="700" fill="white">Aa</text></g>
+  </g>
+</svg>
